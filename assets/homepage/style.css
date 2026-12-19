@@ -67,3 +67,21 @@ body{font-size:17px}.nav-inner{gap:40px}nav a{font-size:16px;padding:22px 15px}.
 @keyframes coffee-greeting{0%{transform:rotate(0)}30%{transform:rotate(-7deg) translateY(-2px)}65%{transform:rotate(3deg)}100%{transform:rotate(-3deg) translateY(-1px)}}
 @keyframes pie-greeting{0%{transform:rotate(0)}40%{transform:rotate(7deg) translateY(-3px)}75%{transform:rotate(-2deg)}100%{transform:rotate(4deg) translateY(-2px)}}
 @media(prefers-reduced-motion:reduce){.coffee-taro-frame .coffee-motion,.coffee-taro-frame .pie-motion{animation:none!important;transform:none!important;transition:none}}
+
+/* Research milestones */
+.news-list{gap:0;--rail:5.2rem}
+.news-list li,.news-list li:hover{position:relative;display:grid;grid-template-columns:var(--rail) 1fr;gap:20px;background:none;border:0;box-shadow:none;padding:8px 0;transform:none;line-height:1.55}
+.news-list time{font-variant-numeric:tabular-nums;color:#697b62;font-weight:500;letter-spacing:.02em}
+.news-list li:before,.news-list li:after{content:"";position:absolute;left:var(--rail);pointer-events:none}
+.news-list li:before{top:0;bottom:0;border-left:1px solid #ced7c5}
+.news-list li:first-child:before{top:20px}
+.news-list li:last-child:before{bottom:auto;height:20px}
+.news-list li:after{top:17px;width:7px;height:7px;margin-left:-3px;border-radius:50%;background:#a3b399;box-shadow:0 0 0 3px #f9f8f2;transition:transform .2s}
+.news-list li.milestone:after{background:#326049;box-shadow:0 0 0 3px #f9f8f2,0 0 0 4px #abbda7}
+.news-list li:hover:after{transform:scale(1.2)}
+.news-list .milestone time,.milestone .news-text strong{color:#28513b;font-weight:600}
+.milestone .news-text>strong{background:linear-gradient(transparent 71%,#ecdfb6 71%,#ecdfb6 94%,transparent 94%)}
+.paper-box .venue{display:inline-flex;align-items:center;gap:9px;padding:0 10px 0 0;border:1px solid #ccd6c4;border-radius:6px;background:#f5f5eb;color:#405b46;font-size:13px;line-height:26px;font-weight:600;letter-spacing:.04em;overflow:hidden;vertical-align:middle}
+.venue b{display:inline-flex;align-items:center;gap:6px;background:#30533f;color:#fffef6;padding:0 10px;font-weight:600;letter-spacing:.025em}
+.venue b:before{content:"✦";color:#f3d58a;font-size:13px}
+@media(max-width:760px){.news-list{--rail:4rem}.news-list li,.news-list li:hover{gap:14px}.news-list li:after{top:15px}.news-list li:first-child:before{top:18px}.news-list li:last-child:before{height:18px}}
