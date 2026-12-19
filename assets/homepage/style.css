@@ -85,3 +85,25 @@ body{font-size:17px}.nav-inner{gap:40px}nav a{font-size:16px;padding:22px 15px}.
 .venue b{display:inline-flex;align-items:center;gap:6px;background:#30533f;color:#fffef6;padding:0 10px;font-weight:600;letter-spacing:.025em}
 .venue b:before{content:"✦";color:#f3d58a;font-size:13px}
 @media(max-width:760px){.news-list{--rail:4rem}.news-list li,.news-list li:hover{gap:14px}.news-list li:after{top:15px}.news-list li:first-child:before{top:18px}.news-list li:last-child:before{height:18px}}
+
+/* Collaboration invitation */
+.contact-note{
+  display:flex;align-items:center;position:relative;width:fit-content;max-width:100%;
+  margin:18px 0 12px;padding:10px 16px 10px 20px;
+  border:1px solid #d9decb;border-radius:5px 8px 6px 7px;
+  background:linear-gradient(108deg,#f2f4e8e6,#faf9ed);
+  box-shadow:0 2px 2px #3a4a2c06,0 6px 14px -10px #455c3426;
+  color:#40583e;font-size:clamp(15px,1.17vw,16px);line-height:1.6;text-wrap:balance;
+}
+.contact-note::before{
+  content:"";position:absolute;inset:4px auto 4px 4px;width:4px;border-radius:1px;
+  background:repeating-linear-gradient(145deg,#78957d 0 6px,transparent 6px 10px,#d6a066 10px 16px,transparent 16px 20px);opacity:.76;
+}
+.contact-note strong{white-space:nowrap;font-weight:600;color:var(--green)}
+.contact-note svg{vertical-align:-.16em}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .contact-note svg{transition:transform .45s var(--ease)}
+  .contact-note:is(:hover,:focus-visible) svg{transform:translate(3px,-3px) rotate(5deg)}
+}
+@media(max-width:1100px){.contact-note{font-size:14px}}
+@media(max-width:600px){.contact-note{padding-inline:17px 12px;line-height:1.55}}
